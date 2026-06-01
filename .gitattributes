@@ -1,1 +1,2 @@
 *.zip filter=lfs diff=lfs merge=lfs -text
+lp[[:space:]]muudel.zip filter=lfs diff=lfs merge=lfs -text
